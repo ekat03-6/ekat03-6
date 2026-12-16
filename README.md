@@ -2,7 +2,7 @@
 名古屋市立大学データサイエンス学部
 山本研究室所属
 
-## 関心領域
+##　Interests
 - 機械学習・深層学習
 - 数理最適化
 - ソフトウェアエンジニアリング
@@ -35,7 +35,7 @@ Solar Wind Prediction Tournament 2026において、
 
 [Case Study](https://github.com/ekat03-6/solar-wind-forecasting-case-study)
 
-## スキル
+## Technical Skills
 
 ### プログラミング言語
 
@@ -51,10 +51,9 @@ Solar Wind Prediction Tournament 2026において、
 
 ### データベース・インフラ
 
-- PostgreSQL
-- Linux（Ubuntu Server）
-- Nginx
-- Docker
+- PostgreSQL (使用経験あり)
+- Linux　
+- Nginx (使用経験あり)
 
 ### 開発ツール
 
