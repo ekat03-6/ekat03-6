@@ -1,4 +1,4 @@
-# 加藤　瑛一 | Eiichi KATO
+# Eiichi KATO
 名古屋市立大学データサイエンス学部
 山本研究室所属
 
