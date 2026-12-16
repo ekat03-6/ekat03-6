@@ -33,7 +33,7 @@ Solar Wind Prediction Tournament 2026において、
 
 **技術:** Python, PyTorch, Docker, Linux
 
-[Case Study](https://github.com/ekat03-6/solar-wind-forecasting-case-study)
+[Case Study](https://github.com/ekat03-6/solar-wind-forecasting)
 
 ## Technical Skills
 
