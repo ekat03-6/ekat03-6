@@ -20,7 +20,7 @@
 **技術:** Python, FastAPI, React, TypeScript,
 PostgreSQL, OR-Tools, Nginx
 
-[Case Study]()
+[Case Study](https://github.com/ekat03-6/staffing-solver-case-study)
 
 ### Solar Wind Forecasting | 共同プロジェクト
 
